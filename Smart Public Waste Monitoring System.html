@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Public Waste Monitoring System</title>
+    <link rel="stylesheet" href="./Smart Public Waste Monitoring System_files/style.css">
+</head>
+<body>
+
+<header>
+    <h2>🌱 Smart Waste Monitoring</h2>
+    <nav>
+        <a href="http://127.0.0.1:5500/index.html#home">Home</a>
+        <a href="http://127.0.0.1:5500/index.html#dashboard">Dashboard</a>
+        <a href="http://127.0.0.1:5500/index.html#monitoring">Monitoring</a>
+        <a href="http://127.0.0.1:5500/index.html#about">About</a>
+        <a href="http://127.0.0.1:5500/index.html#report">Report</a>
+    </nav>
+</header>
+
+<!-- OUTPUT 1: HOME PAGE -->
+<section class="hero" id="home">
+    <h1>Smart Public Waste Monitoring System</h1>
+    <p>Smart Technology for a Cleaner and Greener Community</p>
+    <a href="http://127.0.0.1:5500/index.html#dashboard" class="btn">Explore Dashboard</a>
+</section>
+
+<!-- OUTPUT 2: DASHBOARD -->
+<section id="dashboard">
+    <h2>📊 Waste Monitoring Dashboard</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🗑️ Total Bins</h3>
+            <h1 id="totalBins">5</h1>
+        </div>
+
+        <div class="card">
+            <h3>🟢 Available Bins</h3>
+            <h1 id="availableBins">2</h1>
+        </div>
+
+        <div class="card">
+            <h3>🟠 Almost Full</h3>
+            <h1 id="almostBins">1</h1>
+        </div>
+
+        <div class="card">
+            <h3>🔴 Full Bins</h3>
+            <h1 id="fullBins">2</h1>
+        </div>
+    </div>
+</section>
+
+<!-- OUTPUT 3: WASTE MONITORING -->
+<section id="monitoring">
+    <h2>🗑️ Waste Bin Monitoring</h2>
+
+    <div class="bins" id="binContainer">
+            <div class="bin-card">
+
+                <h3>📍 City Park</h3>
+
+                <p>Bin ID: BIN001</p>
+
+                <div class="progress">
+                    <div class="progress-bar available" style="width:35%">
+                    </div>
+                </div>
+
+                <p>Waste Level: 35%</p>
+
+                <p class="status">Available</p>
+
+            </div>
+        
+            <div class="bin-card">
+
+                <h3>📍 Bus Stand</h3>
+
+                <p>Bin ID: BIN002</p>
+
+                <div class="progress">
+                    <div class="progress-bar warning" style="width:78%">
+                    </div>
+                </div>
+
+                <p>Waste Level: 78%</p>
+
+                <p class="status">Almost Full</p>
+
+            </div>
+        
+            <div class="bin-card">
+
+                <h3>📍 Market Area</h3>
+
+                <p>Bin ID: BIN003</p>
+
+                <div class="progress">
+                    <div class="progress-bar full" style="width:95%">
+                    </div>
+                </div>
+
+                <p>Waste Level: 95%</p>
+
+                <p class="status">Full - Collect Waste</p>
+
+            </div>
+        
+            <div class="bin-card">
+
+                <h3>📍 School Area</h3>
+
+                <p>Bin ID: BIN004</p>
+
+                <div class="progress">
+                    <div class="progress-bar available" style="width:45%">
+                    </div>
+                </div>
+
+                <p>Waste Level: 45%</p>
+
+                <p class="status">Available</p>
+
+            </div>
+        
+            <div class="bin-card">
+
+                <h3>📍 Railway Station</h3>
+
+                <p>Bin ID: BIN005</p>
+
+                <div class="progress">
+                    <div class="progress-bar full" style="width:92%">
+                    </div>
+                </div>
+
+                <p>Waste Level: 92%</p>
+
+                <p class="status">Full - Collect Waste</p>
+
+            </div>
+        </div>
+
+    <p class="note">
+        Note: These are sample monitoring values.
+        Real-time monitoring requires IoT sensors.
+    </p>
+</section>
+
+<!-- ABOUT PROJECT -->
+<section id="about">
+    <h2>🌍 About Our Project</h2>
+
+    <div class="about">
+        <p>
+            The Smart Public Waste Monitoring System is a
+            community-based project designed to improve public
+            cleanliness and waste collection using modern technology.
+        </p>
+
+        <h3>Project Objectives</h3>
+        <ul>
+            <li>Monitor public dustbin waste levels.</li>
+            <li>Identify overflowing garbage bins.</li>
+            <li>Improve waste collection efficiency.</li>
+            <li>Reduce environmental pollution.</li>
+            <li>Promote a clean and healthy community.</li>
+        </ul>
+
+        <h3>Technologies Used</h3>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>IoT Sensors (future integration)</li>
+        </ul>
+    </div>
+</section>
+
+<!-- OUTPUT 4: COMPLAINT FORM -->
+<section id="report">
+    <h2>📢 Report Waste Problems</h2>
+
+    <form id="reportForm">
+
+        <label>Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required="">
+
+        <label>Location</label>
+        <input type="text" id="location" placeholder="Enter location" required="">
+
+        <label>Problem Type</label>
+        <select id="problem" required="">
+            <option value="">Select Problem</option>
+            <option>Overflowing Dustbin</option>
+            <option>Uncollected Garbage</option>
+            <option>Damaged Dustbin</option>
+            <option>Other</option>
+        </select>
+
+        <label>Description</label>
+        <textarea id="description" placeholder="Describe the problem..." rows="4" required=""></textarea>
+
+        <label>Upload Waste Image</label>
+        <input type="file" id="wasteImage" accept="image/*" required="">
+
+        <img id="imagePreview" src="http://127.0.0.1:5500/index.html" alt="Selected waste image preview" style="display: none;">
+
+        <button type="submit">Submit Report</button>
+
+        <p id="message">Thank you Shagun! Your report about Overflowing Dustbin at bidar has been submitted successfully.</p>
+    </form>
+</section>
+
+<footer>
+    <h3>🌱 Smart Public Waste Monitoring System</h3>
+    <p>Building a Cleaner and Greener Community</p>
+    <p>© 2026 Community Project. All Rights Reserved.</p>
+</footer>
+
+<script src="./Smart Public Waste Monitoring System_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
